@@ -1,0 +1,153 @@
+body
+{
+  margin: 0;
+}
+.header{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-left: 30px;
+  padding-right: 50px;
+  background-color: rgb(33, 13, 13);
+}
+.companyLogo
+{
+  color: aliceblue;
+  text-decoration: none;
+}
+.LogoLink
+{
+  text-decoration: none;
+}
+span{
+  display: flex;
+  gap: 10px;
+}
+.link{
+  color: aliceblue;
+  text-decoration: none;
+  font-size: 1.25rem;
+
+}
+.link:hover
+{
+  text-decoration: underline;
+}
+
+.main-home
+{
+  margin-top: 0;
+  background-color: rgba(12, 7, 7, 0.877);
+  height: 647px;
+}
+
+.content-main{
+  margin: 0%;
+  color: rgb(12, 106, 188);
+  position: absolute;
+  top:300px;
+  justify-self: center;
+}
+
+.sign-in{
+  display: flex;
+  background-color:  rgba(12, 7, 7, 0.877);
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  row-gap: 30px;
+  height:649px ;
+}
+.sign-in>h1{
+  color:rgb(12, 106, 188) ;
+}
+
+.sign-up{
+  display: flex;
+  background-color:  rgba(12, 7, 7, 0.877);
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  row-gap: 30px;
+  height:649px ;
+}
+.sign-up>h1{
+  color:rgb(12, 106, 188) ;
+}
+
+.delete{
+  display: flex;
+  background-color:  rgba(12, 7, 7, 0.877);
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  row-gap: 30px;
+  height:649px ;
+}
+.delete>h1{
+  color:rgb(12, 106, 188) ;
+}
+
+.user-area{
+  display: flex;
+  gap: 20px;
+}
+
+.password-area{
+  display: flex;
+  gap:30px;
+}
+
+.user-area>label{
+  font-size: 1.25rem;
+  color:rgb(12, 106, 188); 
+}
+
+.user-area>input{
+  border-radius: 10px;
+}
+
+.password-area>label{
+  font-size: 1.25rem;
+  color:rgb(12, 106, 188); 
+}
+
+.password-area>input{
+  border-radius: 10px;
+}
+
+.signin-btn
+{
+  width : 100px ;
+  height :30px;
+  font-size: 1rem;
+  border-radius: 10px;
+  background-color: rgb(219, 119, 38);
+  color: aliceblue; 
+
+
+}
+
+.signup-btn
+{
+  width : 100px ;
+  height :30px;
+  font-size: 1rem;
+  border-radius: 10px;
+  background-color: green;
+  color: aliceblue; 
+
+
+}
+
+.delete-btn
+{
+  width : 100px ;
+  height :30px;
+  font-size: 1rem;
+  border-radius: 10px;
+  background-color: red;
+  color: aliceblue; 
+
+
+}
